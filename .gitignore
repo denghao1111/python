@@ -1,0 +1,20 @@
+# Python缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+venv/
+env/
+.env
+.venv
+
+# IDE配置（根据你的编辑器添加，如VS Code、PyCharm）
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 操作系统文件
+.DS_Store  # macOS
+Thumbs.db  # Windows
